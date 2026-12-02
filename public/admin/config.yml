@@ -384,6 +384,14 @@ collections:
                 label: "Close"
                 widget: "string"
                 required: false
+              - name: "veneers"
+                label: "Veneers"
+                widget: "string"
+                required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "string"
+                required: false
           - name: "lang"
             label: "Lang"
             widget: "object"
@@ -442,6 +450,14 @@ collections:
                 required: false
               - name: "followUs"
                 label: "Follow Us"
+                widget: "string"
+                required: false
+              - name: "whatsappFloat"
+                label: "Whatsapp Float"
+                widget: "string"
+                required: false
+              - name: "whatsappMessage"
+                label: "Whatsapp Message"
                 widget: "string"
                 required: false
           - name: "hero"
@@ -661,7 +677,7 @@ collections:
                 required: false
               - name: "introText"
                 label: "Intro Text"
-                widget: "text"
+                widget: "string"
                 required: false
               - name: "identity"
                 label: "Identity"
@@ -1156,6 +1172,34 @@ collections:
                     label: "Description"
                     widget: "text"
                     required: false
+              - name: "veneers"
+                label: "Veneers"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "description"
+                    label: "Description"
+                    widget: "text"
+                    required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "description"
+                    label: "Description"
+                    widget: "text"
+                    required: false
           - name: "notFound"
             label: "Not Found"
             widget: "object"
@@ -1196,6 +1240,206 @@ collections:
                 label: "Decline"
                 widget: "string"
                 required: false
+          - name: "landing"
+            label: "Landing"
+            widget: "object"
+            required: false
+            collapsed: true
+            fields:
+              - name: "veneers"
+                label: "Veneers"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "kicker"
+                    label: "Kicker"
+                    widget: "string"
+                    required: false
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "subtitle"
+                    label: "Subtitle"
+                    widget: "text"
+                    required: false
+                  - name: "imageAlt"
+                    label: "Image Alt"
+                    widget: "string"
+                    required: false
+                  - name: "intro"
+                    label: "Intro"
+                    widget: "list"
+                    required: false
+                  - name: "benefitsTitle"
+                    label: "Benefits Title"
+                    widget: "string"
+                    required: false
+                  - name: "benefits"
+                    label: "Benefits"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "stepsTitle"
+                    label: "Steps Title"
+                    widget: "string"
+                    required: false
+                  - name: "steps"
+                    label: "Steps"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "travel"
+                    label: "Travel"
+                    widget: "text"
+                    required: false
+                  - name: "resultsTitle"
+                    label: "Results Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqTitle"
+                    label: "Faq Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqs"
+                    label: "Faqs"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "q"
+                        label: "Q"
+                        widget: "string"
+                        required: false
+                      - name: "a"
+                        label: "A"
+                        widget: "text"
+                        required: false
+                  - name: "ctaTitle"
+                    label: "Cta Title"
+                    widget: "string"
+                    required: false
+                  - name: "ctaText"
+                    label: "Cta Text"
+                    widget: "text"
+                    required: false
+                  - name: "waMessage"
+                    label: "Wa Message"
+                    widget: "string"
+                    required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "kicker"
+                    label: "Kicker"
+                    widget: "string"
+                    required: false
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "subtitle"
+                    label: "Subtitle"
+                    widget: "text"
+                    required: false
+                  - name: "imageAlt"
+                    label: "Image Alt"
+                    widget: "string"
+                    required: false
+                  - name: "intro"
+                    label: "Intro"
+                    widget: "list"
+                    required: false
+                  - name: "benefitsTitle"
+                    label: "Benefits Title"
+                    widget: "string"
+                    required: false
+                  - name: "benefits"
+                    label: "Benefits"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "stepsTitle"
+                    label: "Steps Title"
+                    widget: "string"
+                    required: false
+                  - name: "steps"
+                    label: "Steps"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "travel"
+                    label: "Travel"
+                    widget: "text"
+                    required: false
+                  - name: "resultsTitle"
+                    label: "Results Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqTitle"
+                    label: "Faq Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqs"
+                    label: "Faqs"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "q"
+                        label: "Q"
+                        widget: "string"
+                        required: false
+                      - name: "a"
+                        label: "A"
+                        widget: "text"
+                        required: false
+                  - name: "ctaTitle"
+                    label: "Cta Title"
+                    widget: "string"
+                    required: false
+                  - name: "ctaText"
+                    label: "Cta Text"
+                    widget: "text"
+                    required: false
+                  - name: "waMessage"
+                    label: "Wa Message"
+                    widget: "string"
+                    required: false
       - name: "locale_en"
         label: "Textos en inglés"
         file: "public/locales/en/translation.json"
@@ -1238,6 +1482,14 @@ collections:
                 label: "Close"
                 widget: "string"
                 required: false
+              - name: "veneers"
+                label: "Veneers"
+                widget: "string"
+                required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "string"
+                required: false
           - name: "lang"
             label: "Lang"
             widget: "object"
@@ -1296,6 +1548,14 @@ collections:
                 required: false
               - name: "followUs"
                 label: "Follow Us"
+                widget: "string"
+                required: false
+              - name: "whatsappFloat"
+                label: "Whatsapp Float"
+                widget: "string"
+                required: false
+              - name: "whatsappMessage"
+                label: "Whatsapp Message"
                 widget: "string"
                 required: false
           - name: "hero"
@@ -1515,7 +1775,7 @@ collections:
                 required: false
               - name: "introText"
                 label: "Intro Text"
-                widget: "text"
+                widget: "string"
                 required: false
               - name: "identity"
                 label: "Identity"
@@ -2010,6 +2270,34 @@ collections:
                     label: "Description"
                     widget: "text"
                     required: false
+              - name: "veneers"
+                label: "Veneers"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "description"
+                    label: "Description"
+                    widget: "text"
+                    required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "description"
+                    label: "Description"
+                    widget: "text"
+                    required: false
           - name: "notFound"
             label: "Not Found"
             widget: "object"
@@ -2050,3 +2338,203 @@ collections:
                 label: "Decline"
                 widget: "string"
                 required: false
+          - name: "landing"
+            label: "Landing"
+            widget: "object"
+            required: false
+            collapsed: true
+            fields:
+              - name: "veneers"
+                label: "Veneers"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "kicker"
+                    label: "Kicker"
+                    widget: "string"
+                    required: false
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "subtitle"
+                    label: "Subtitle"
+                    widget: "text"
+                    required: false
+                  - name: "imageAlt"
+                    label: "Image Alt"
+                    widget: "string"
+                    required: false
+                  - name: "intro"
+                    label: "Intro"
+                    widget: "list"
+                    required: false
+                  - name: "benefitsTitle"
+                    label: "Benefits Title"
+                    widget: "string"
+                    required: false
+                  - name: "benefits"
+                    label: "Benefits"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "stepsTitle"
+                    label: "Steps Title"
+                    widget: "string"
+                    required: false
+                  - name: "steps"
+                    label: "Steps"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "travel"
+                    label: "Travel"
+                    widget: "text"
+                    required: false
+                  - name: "resultsTitle"
+                    label: "Results Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqTitle"
+                    label: "Faq Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqs"
+                    label: "Faqs"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "q"
+                        label: "Q"
+                        widget: "string"
+                        required: false
+                      - name: "a"
+                        label: "A"
+                        widget: "text"
+                        required: false
+                  - name: "ctaTitle"
+                    label: "Cta Title"
+                    widget: "string"
+                    required: false
+                  - name: "ctaText"
+                    label: "Cta Text"
+                    widget: "text"
+                    required: false
+                  - name: "waMessage"
+                    label: "Wa Message"
+                    widget: "string"
+                    required: false
+              - name: "smileDesign"
+                label: "Smile Design"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - name: "kicker"
+                    label: "Kicker"
+                    widget: "string"
+                    required: false
+                  - name: "title"
+                    label: "Title"
+                    widget: "string"
+                    required: false
+                  - name: "subtitle"
+                    label: "Subtitle"
+                    widget: "text"
+                    required: false
+                  - name: "imageAlt"
+                    label: "Image Alt"
+                    widget: "string"
+                    required: false
+                  - name: "intro"
+                    label: "Intro"
+                    widget: "list"
+                    required: false
+                  - name: "benefitsTitle"
+                    label: "Benefits Title"
+                    widget: "string"
+                    required: false
+                  - name: "benefits"
+                    label: "Benefits"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "stepsTitle"
+                    label: "Steps Title"
+                    widget: "string"
+                    required: false
+                  - name: "steps"
+                    label: "Steps"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "description"
+                        label: "Description"
+                        widget: "text"
+                        required: false
+                  - name: "travel"
+                    label: "Travel"
+                    widget: "text"
+                    required: false
+                  - name: "resultsTitle"
+                    label: "Results Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqTitle"
+                    label: "Faq Title"
+                    widget: "string"
+                    required: false
+                  - name: "faqs"
+                    label: "Faqs"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - name: "q"
+                        label: "Q"
+                        widget: "string"
+                        required: false
+                      - name: "a"
+                        label: "A"
+                        widget: "text"
+                        required: false
+                  - name: "ctaTitle"
+                    label: "Cta Title"
+                    widget: "string"
+                    required: false
+                  - name: "ctaText"
+                    label: "Cta Text"
+                    widget: "text"
+                    required: false
+                  - name: "waMessage"
+                    label: "Wa Message"
+                    widget: "string"
+                    required: false
