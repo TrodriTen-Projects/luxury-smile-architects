@@ -32,6 +32,8 @@ export const PAGES = [
   { id: "team", paths: { es: "/equipo", en: "/en/team" }, changefreq: "monthly", priority: "0.8" },
   { id: "about", paths: { es: "/quienes-somos", en: "/en/about" }, changefreq: "yearly", priority: "0.7" },
   { id: "contact", paths: { es: "/contacto", en: "/en/contact" }, changefreq: "yearly", priority: "0.9" },
+  { id: "veneers", paths: { es: "/carillas-de-porcelana-madrid", en: "/en/porcelain-veneers-madrid" }, changefreq: "monthly", priority: "0.9" },
+  { id: "smileDesign", paths: { es: "/diseno-de-sonrisa-madrid", en: "/en/smile-design-madrid" }, changefreq: "monthly", priority: "0.9" },
 ];
 
 /**
