@@ -53,6 +53,16 @@ export const PAGES: AppPage[] = [
     paths: { es: "/contacto", en: "/en/contact" },
     load: () => import("@/pages/Contact"),
   },
+  {
+    id: "veneers",
+    paths: { es: "/carillas-de-porcelana-madrid", en: "/en/porcelain-veneers-madrid" },
+    load: () => import("@/pages/Veneers"),
+  },
+  {
+    id: "smileDesign",
+    paths: { es: "/diseno-de-sonrisa-madrid", en: "/en/smile-design-madrid" },
+    load: () => import("@/pages/SmileDesign"),
+  },
 ];
 
 /**
