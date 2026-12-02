@@ -15,6 +15,12 @@ import { useContent, pick, type Treatment } from "@/lib/content";
 import { useLocalePath } from "@/lib/use-locale-path";
 import { useSeo } from "@/lib/seo";
 
+/** Treatments that have a page of their own, linked from their card's dialog. */
+const LANDING_PAGES: Record<string, string> = {
+  estetica: "veneers",
+  digital: "smileDesign",
+};
+
 export default function Treatments() {
   const { t, i18n } = useTranslation();
   const p = useLocalePath();
@@ -104,6 +110,13 @@ export default function Treatments() {
                 </DialogDescription>
 
                 <div className="mt-9 flex flex-col gap-4">
+                  {LANDING_PAGES[active.id] && (
+                    <Button asChild size="lg" variant="outline">
+                      <Link to={p(LANDING_PAGES[active.id])} onClick={() => setActive(null)}>
+                        {t("common.viewTreatment")}
+                      </Link>
+                    </Button>
+                  )}
                   <Button asChild size="lg">
                     <Link to={p("contact")} onClick={() => setActive(null)}>
                       {t("common.bookCta")}
