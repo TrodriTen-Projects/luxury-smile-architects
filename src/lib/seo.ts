@@ -31,6 +31,8 @@ export interface SeoInput {
   type?: "website" | "article";
   /** Keeps the page out of the index (404), while still following its links. */
   noindex?: boolean;
+  /** Questions and answers shown on the page, published as a FAQPage node. */
+  faqs?: { q: string; a: string }[];
 }
 
 function absolute(url: string): string {
@@ -104,13 +106,22 @@ function upsertSchema(graph: object): void {
   element.textContent = JSON.stringify(graph);
 }
 
-export function useSeo({ pageId, image, type = "website", noindex = false }: SeoInput): void {
+export function useSeo({
+  pageId,
+  image,
+  type = "website",
+  noindex = false,
+  faqs,
+}: SeoInput): void {
   const { t, i18n } = useTranslation();
   const language = i18n.resolvedLanguage ?? "es";
   const content = useContent();
   const locale = (language.startsWith("en") ? "en" : "es") as Locale;
   const path = pathFor(pageId, locale);
   const key = pageId;
+  // Serialised so a fresh array from `t(..., { returnObjects })` on every render
+  // does not rerun the effect.
+  const faqKey = JSON.stringify(faqs ?? []);
 
   useEffect(() => {
     const title = t(`seo.${key}.title`);
@@ -140,8 +151,25 @@ export function useSeo({ pageId, image, type = "website", noindex = false }: Seo
     upsertMeta("name", "twitter:description", description);
     upsertMeta("name", "twitter:image", socialImage);
 
-    upsertSchema(
-      buildGraph(content, { key, path, title, description, image: socialImage }, language),
-    );
-  }, [t, key, pageId, path, locale, image, type, noindex, language, content]);
+    const graph = buildGraph(
+      content,
+      { key, path, title, description, image: socialImage },
+      language,
+    ) as { "@graph": object[] };
+    const questions = JSON.parse(faqKey) as { q: string; a: string }[];
+    if (questions.length > 0) {
+      // Same single JSON-LD block as every other page; the prerender check
+      // rejects a second one.
+      graph["@graph"].push({
+        "@type": "FAQPage",
+        "@id": `${canonical}#faq`,
+        mainEntity: questions.map((faq) => ({
+          "@type": "Question",
+          name: faq.q,
+          acceptedAnswer: { "@type": "Answer", text: faq.a },
+        })),
+      });
+    }
+    upsertSchema(graph);
+  }, [t, key, pageId, path, locale, image, type, noindex, language, content, faqKey]);
 }
