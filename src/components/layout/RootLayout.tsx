@@ -6,6 +6,7 @@ import { Navbar } from "./Navbar";
 import { Footer } from "./Footer";
 import { ScrollToTop } from "./ScrollToTop";
 import { ConsentBanner } from "@/components/ConsentBanner";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { entryInitial, releaseEntryAnimations } from "@/lib/prerendered";
 import { switchLanguage } from "@/lib/i18n";
 import { localeFromPath } from "@/lib/routes";
@@ -55,6 +56,7 @@ export function RootLayout() {
         </motion.div>
       </main>
       <Footer />
+      <WhatsAppButton />
       <ConsentBanner />
     </>
   );
