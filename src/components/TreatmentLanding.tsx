@@ -11,7 +11,7 @@ import { useSeo } from "@/lib/seo";
 
 /**
  * One page per treatment, written for the search people actually type
- * (¬´carillas de porcelana Madrid¬ª). Copy lives under `landing.<pageId>` in the
+ * («carillas de porcelana Madrid»). Copy lives under `landing.<pageId>` in the
  * locale files; this component only lays it out, so a new treatment page is a
  * route, a two-line page file and its texts.
  */
