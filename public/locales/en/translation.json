@@ -7,7 +7,9 @@
     "about": "About Us",
     "book": "Book now",
     "menu": "Menu",
-    "close": "Close"
+    "close": "Close",
+    "veneers": "Porcelain veneers",
+    "smileDesign": "Smile design"
   },
   "lang": {
     "switch": "Language",
@@ -23,7 +25,9 @@
     "back": "Back",
     "viewResults": "View results",
     "talkToUs": "Talk to us",
-    "followUs": "Follow us on Instagram"
+    "followUs": "Follow us on Instagram",
+    "whatsappFloat": "Message us on WhatsApp",
+    "whatsappMessage": "Hi, I'd like information about improving my smile."
   },
   "hero": {
     "kicker": "Aesthetic dentistry in Madrid",
@@ -244,11 +248,11 @@
   },
   "seo": {
     "home": {
-      "title": "Luxury Smile Architects · Aesthetic Dentistry in Madrid",
-      "description": "Aesthetic dentistry in the Salamanca district, Madrid. Smile design with Dr. Martín Prato. Calle de Recoletos 20 · +34 689 440 906."
+      "title": "Porcelain veneers and smile design in Madrid · Luxury Smile Architects",
+      "description": "Porcelain veneers and smile design in Madrid’s Salamanca district. Our own laboratory, your new smile in 3 appointments and a 2-year guarantee. Calle de Recoletos 20 · +34 689 440 906."
     },
     "treatments": {
-      "title": "Treatments · Luxury Smile Architects Madrid",
+      "title": "Veneers, implants and whitening in Madrid · Luxury Smile Architects",
       "description": "Veneers, smile design, implants, whitening and oral rehabilitation in Madrid. Calle de Recoletos 20, Salamanca district · +34 689 440 906."
     },
     "results": {
@@ -270,6 +274,14 @@
     "notFound": {
       "title": "Page not found · Luxury Smile Architects",
       "description": "The link you followed does not exist. Go back to the homepage or contact the clinic at Calle de Recoletos 20, Salamanca district, Madrid."
+    },
+    "veneers": {
+      "title": "Porcelain veneers in Madrid · Luxury Smile Architects",
+      "description": "Bespoke porcelain veneers in Madrid's Salamanca district. Own lab, IPS e.max by Ivoclar, your new smile in 3 appointments and a 2-year guarantee. Calle de Recoletos 20."
+    },
+    "smileDesign": {
+      "title": "Smile design in Madrid · Luxury Smile Architects",
+      "description": "Bespoke smile design in Madrid: see it and try it before we start. Own lab, 3 appointments and a 2-year guarantee. Calle de Recoletos 20, Salamanca district."
     }
   },
   "notFound": {
@@ -282,5 +294,173 @@
     "text": "We use analytics and advertising cookies (Google Analytics and Meta) to understand how you reached the site. Nothing is enabled until you accept, and you can decline without losing any functionality.",
     "accept": "Accept",
     "decline": "Decline"
+  },
+  "landing": {
+    "veneers": {
+      "kicker": "Porcelain veneers · Madrid",
+      "title": "Porcelain veneers in Madrid",
+      "subtitle": "Bespoke porcelain veneers in the Salamanca district, designed with Dr. Martín Prato and crafted in our own lab. Your new smile in 3 appointments.",
+      "imageAlt": "Patient with porcelain veneers at Luxury Smile Architects, Madrid",
+      "intro": [
+        "Porcelain veneers are ultra-thin shells bonded to the front of the teeth. They correct colour, shape, size and small gaps, bringing harmony and light back to your smile with a completely natural look.",
+        "At Luxury Smile Architects we don't do catalogue smiles. We study your face, lips and the way you smile, design your new smile digitally and let you try it in your mouth before we start. Every design is reviewed and approved by Dr. Martín Prato and made in our own lab, with no intermediaries.",
+        "We work with IPS e.max porcelain by Ivoclar (lithium disilicate and e.max ZirCAD zirconia), world-leading materials for strength and natural beauty."
+      ],
+      "benefitsTitle": "Why choose our veneers",
+      "benefits": [
+        {
+          "title": "Our own lab",
+          "description": "Your veneers are crafted in our lab, with no intermediaries. Control over every detail and shorter timelines."
+        },
+        {
+          "title": "See your smile first",
+          "description": "Digital design and an in-mouth trial: you choose shape and shade before anything is final."
+        },
+        {
+          "title": "IPS e.max porcelain by Ivoclar",
+          "description": "World-leading lithium disilicate and zirconia: strong, colour-stable and naturally translucent."
+        },
+        {
+          "title": "Only what's needed",
+          "description": "We only prepare the tooth when necessary, and just enough for a natural, long-lasting result."
+        },
+        {
+          "title": "2-year guarantee",
+          "description": "We stand by our work. With good care, porcelain can last more than fifteen years."
+        },
+        {
+          "title": "In the heart of Madrid",
+          "description": "Calle de Recoletos 20, Salamanca district, next to Puerta de Alcalá. A boutique clinic with few patients."
+        }
+      ],
+      "stepsTitle": "Your veneers in 3 appointments",
+      "steps": [
+        {
+          "title": "Assessment",
+          "description": "A full study with Dr. César, our clinical director: photos, digital scan and X-ray. We talk about what you'd like to achieve and give you your plan and quote."
+        },
+        {
+          "title": "Design trial",
+          "description": "You try in your mouth the design approved by Dr. Martín Prato. You choose shape, shade and material, and we prepare the teeth only if needed."
+        },
+        {
+          "title": "Your new smile",
+          "description": "Final try-in, your approval and placement. We finish with a check-up and a night guard to protect them."
+        }
+      ],
+      "travel": "Coming from abroad or outside Madrid? We complete your treatment in a week and a half: assessment on Wednesday, design trial on Monday and your new smile on Thursday.",
+      "resultsTitle": "Real smiles from our patients",
+      "faqTitle": "Veneers FAQ",
+      "faqs": [
+        {
+          "q": "How long do porcelain veneers last?",
+          "a": "With good hygiene and regular check-ups, porcelain can last more than fifteen years. Your treatment also comes with a 2-year guarantee."
+        },
+        {
+          "q": "Do my teeth need to be filed down?",
+          "a": "Only when necessary, and only the minimum. At your assessment we explain exactly what your case needs."
+        },
+        {
+          "q": "How many appointments does it take?",
+          "a": "Three: assessment, design trial and placement. If you're travelling, we fit it into a week and a half."
+        },
+        {
+          "q": "Will people notice I have veneers?",
+          "a": "No. We design shape and shade around your face and smile, and e.max porcelain has the same translucency as natural enamel."
+        },
+        {
+          "q": "Porcelain or composite veneers?",
+          "a": "Porcelain is stronger, stain-resistant and keeps its shine over the years. Composite is a resin shaped directly in the mouth: more affordable, but it wears and stains sooner."
+        },
+        {
+          "q": "How much do veneers cost in Madrid?",
+          "a": "It depends on the number of veneers and each case. At your assessment we study your smile and give you a fixed, written quote."
+        }
+      ],
+      "ctaTitle": "Shall we talk about your new smile?",
+      "ctaText": "Book your appointment at Calle de Recoletos 20 or message us on WhatsApp and we'll tell you how your case would work.",
+      "waMessage": "Hi, I'd like information about porcelain veneers."
+    },
+    "smileDesign": {
+      "kicker": "Smile design · Madrid",
+      "title": "Smile design in Madrid",
+      "subtitle": "A smile designed for your face, not from a catalogue. You see it and try it before we start, and we craft it in our own lab in just 3 appointments.",
+      "imageAlt": "Digital smile design at Luxury Smile Architects, Madrid",
+      "intro": [
+        "Smile design is a complete study of your face, lips, gums and teeth to create a smile in harmony with you. It's not just whiter teeth: it's proportion, shape and natural beauty.",
+        "We start with photos and a digital scan, design your smile in 3D and let you try it in your mouth so you can see it on your own face before making any decision. Every design is reviewed and approved by Dr. Martín Prato.",
+        "Depending on your case, the design comes to life with porcelain veneers, composite, whitening, gum contouring or a combination, always with the most conservative treatment possible."
+      ],
+      "benefitsTitle": "How we design your smile",
+      "benefits": [
+        {
+          "title": "Made for your face",
+          "description": "We study your features, the way you smile and your personality. Every smile is unique and made to measure."
+        },
+        {
+          "title": "See it before we start",
+          "description": "3D digital design and an in-mouth trial: you decide how you want to smile before anything is final."
+        },
+        {
+          "title": "Our own lab",
+          "description": "Your design is crafted in our lab, with no intermediaries and control over every detail."
+        },
+        {
+          "title": "World-leading materials",
+          "description": "IPS e.max porcelain by Ivoclar, in lithium disilicate and zirconia, for strength and natural beauty."
+        },
+        {
+          "title": "2-year guarantee",
+          "description": "We stand by our work with a 2-year guarantee."
+        },
+        {
+          "title": "Boutique clinic",
+          "description": "Few patients and time for every case, at Calle de Recoletos 20, Salamanca district."
+        }
+      ],
+      "stepsTitle": "Your smile design in 3 appointments",
+      "steps": [
+        {
+          "title": "Study and assessment",
+          "description": "Photos, digital scan and X-ray with Dr. César, our clinical director. We listen to what you'd like to change and give you your plan and quote."
+        },
+        {
+          "title": "In-mouth trial",
+          "description": "You try the design approved by Dr. Martín Prato and see your new smile on your own face. We fine-tune shape and shade with you."
+        },
+        {
+          "title": "Your new smile",
+          "description": "Final try-in, your approval and placement. We finish with a check-up and show you how to care for it."
+        }
+      ],
+      "travel": "Coming from abroad or outside Madrid? We complete your treatment in a week and a half: assessment on Wednesday, design trial on Monday and your new smile on Thursday.",
+      "resultsTitle": "Smile designs from our patients",
+      "faqTitle": "Smile design FAQ",
+      "faqs": [
+        {
+          "q": "What is smile design?",
+          "a": "It's planning your new smile around your face: proportions, tooth shape, shade and gums. It's designed digitally and tried in your mouth before we start."
+        },
+        {
+          "q": "Can I see the result beforehand?",
+          "a": "Yes. You try the design in your mouth so you can see it on your own face and decide calmly."
+        },
+        {
+          "q": "Is it the same as getting veneers?",
+          "a": "Not exactly. Veneers are one way of bringing the design to life, but depending on your case whitening, composite or gum contouring may be enough."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Three appointments. If you're travelling, we fit it into a week and a half."
+        },
+        {
+          "q": "How much does smile design cost in Madrid?",
+          "a": "It depends on what your smile needs. At your assessment we give you a plan and a fixed, written quote."
+        }
+      ],
+      "ctaTitle": "Let's design your smile",
+      "ctaText": "Book your appointment at Calle de Recoletos 20 or message us on WhatsApp and we'll tell you how your case would work.",
+      "waMessage": "Hi, I'd like information about smile design."
+    }
   }
 }
