@@ -8,6 +8,8 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
 const NAV = [
   { page: "treatments", key: "nav.treatments" },
+  { page: "veneers", key: "nav.veneers" },
+  { page: "smileDesign", key: "nav.smileDesign" },
   { page: "results", key: "nav.results" },
   { page: "team", key: "nav.team" },
   { page: "contact", key: "nav.contact" },
