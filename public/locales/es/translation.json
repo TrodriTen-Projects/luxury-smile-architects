@@ -7,7 +7,9 @@
     "about": "Quiénes somos",
     "book": "Reservar",
     "menu": "Menú",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "veneers": "Carillas de porcelana",
+    "smileDesign": "Diseño de sonrisa"
   },
   "lang": {
     "switch": "Idioma",
@@ -23,7 +25,9 @@
     "back": "Volver",
     "viewResults": "Ver resultados",
     "talkToUs": "Hablar con nosotros",
-    "followUs": "Síguenos en Instagram"
+    "followUs": "Síguenos en Instagram",
+    "whatsappFloat": "Escríbenos por WhatsApp",
+    "whatsappMessage": "Hola, me gustaría información para mejorar mi sonrisa."
   },
   "hero": {
     "kicker": "Odontología estética en Madrid",
@@ -244,11 +248,11 @@
   },
   "seo": {
     "home": {
-      "title": "Luxury Smile Architects · Odontología estética en Madrid",
-      "description": "Odontología estética en el Barrio de Salamanca, Madrid. Diseño de sonrisa con el Dr. Martín Prato. Calle de Recoletos 20 · +34 689 440 906."
+      "title": "Carillas de porcelana y diseño de sonrisa en Madrid · Luxury Smile Architects",
+      "description": "Carillas de porcelana y diseño de sonrisa en el Barrio de Salamanca, Madrid. Laboratorio propio, tu sonrisa en 3 citas y 2 años de garantía. Calle de Recoletos 20 · +34 689 440 906."
     },
     "treatments": {
-      "title": "Tratamientos · Luxury Smile Architects Madrid",
+      "title": "Carillas, implantes y blanqueamiento en Madrid · Luxury Smile Architects",
       "description": "Carillas, diseño de sonrisa, implantes, blanqueamiento y rehabilitación oral en Madrid. Calle de Recoletos 20, Barrio de Salamanca · +34 689 440 906."
     },
     "results": {
@@ -270,6 +274,14 @@
     "notFound": {
       "title": "Página no encontrada · Luxury Smile Architects",
       "description": "El enlace que has seguido no existe. Vuelve al inicio o contacta con la clínica en Calle de Recoletos 20, Barrio de Salamanca, Madrid."
+    },
+    "veneers": {
+      "title": "Carillas de porcelana en Madrid · Luxury Smile Architects",
+      "description": "Carillas de porcelana a medida en el Barrio de Salamanca, Madrid. Laboratorio propio, IPS e.max de Ivoclar, tu sonrisa en 3 citas y 2 años de garantía. Calle de Recoletos 20."
+    },
+    "smileDesign": {
+      "title": "Diseño de sonrisa en Madrid · Luxury Smile Architects",
+      "description": "Diseño de sonrisa a medida en Madrid: lo ves y lo pruebas antes de empezar. Laboratorio propio, 3 citas y 2 años de garantía. Calle de Recoletos 20, Barrio de Salamanca."
     }
   },
   "notFound": {
@@ -282,5 +294,173 @@
     "text": "Usamos cookies de medición y publicidad (Google Analytics y Meta) para entender cómo llegas a la web. No se activa nada hasta que lo aceptes, y puedes rechazarlo sin perder ninguna funcionalidad.",
     "accept": "Aceptar",
     "decline": "Rechazar"
+  },
+  "landing": {
+    "veneers": {
+      "kicker": "Carillas de porcelana · Madrid",
+      "title": "Carillas de porcelana en Madrid",
+      "subtitle": "Carillas de porcelana a medida en el Barrio de Salamanca, diseñadas con el Dr. Martín Prato y creadas en nuestro laboratorio propio. Tu sonrisa nueva en 3 citas.",
+      "imageAlt": "Paciente con carillas de porcelana en Luxury Smile Architects, Madrid",
+      "intro": [
+        "Las carillas de porcelana son láminas muy finas que se adhieren a la cara visible del diente. Corrigen el color, la forma, el tamaño y las pequeñas separaciones, y devuelven a la sonrisa armonía y luz con un aspecto completamente natural.",
+        "En Luxury Smile Architects no hacemos carillas de catálogo. Estudiamos tu cara, tus labios y tu forma de sonreír, diseñamos tu sonrisa en digital y la pruebas en boca antes de empezar. Cada diseño lo revisa y aprueba el Dr. Martín Prato, y se fabrica en nuestro laboratorio propio, sin intermediarios.",
+        "Trabajamos con porcelana IPS e.max de Ivoclar (disilicato de litio y circonio e.max ZirCAD), materiales de referencia mundial por su resistencia y su naturalidad."
+      ],
+      "benefitsTitle": "Por qué elegir nuestras carillas",
+      "benefits": [
+        {
+          "title": "Laboratorio propio",
+          "description": "Tus carillas se crean en nuestro laboratorio, sin intermediarios. Control de cada detalle y tiempos más cortos."
+        },
+        {
+          "title": "Ves tu sonrisa antes",
+          "description": "Diseño digital y prueba en boca: decides la forma y el color antes de hacer nada definitivo."
+        },
+        {
+          "title": "Porcelana IPS e.max de Ivoclar",
+          "description": "Disilicato de litio y circonio de referencia mundial: resistentes, estables en color y con una translucidez natural."
+        },
+        {
+          "title": "Lo mínimo imprescindible",
+          "description": "Solo preparamos el diente cuando hace falta y lo justo para un resultado natural y duradero."
+        },
+        {
+          "title": "Garantía de 2 años",
+          "description": "Confiamos en nuestro trabajo. Con buenos cuidados, la porcelana puede durar más de quince años."
+        },
+        {
+          "title": "En el corazón de Madrid",
+          "description": "Calle de Recoletos 20, Barrio de Salamanca, junto a la Puerta de Alcalá. Una clínica boutique con pocos pacientes."
+        }
+      ],
+      "stepsTitle": "Tus carillas en 3 citas",
+      "steps": [
+        {
+          "title": "Valoración",
+          "description": "Estudio completo con el Dr. César, director clínico: fotos, escaneo digital y radiografía. Hablamos de lo que quieres conseguir y te damos tu plan y presupuesto."
+        },
+        {
+          "title": "Prueba de tu diseño",
+          "description": "Te probamos en boca el diseño aprobado por el Dr. Martín Prato. Eliges forma, color y material, y preparamos los dientes solo si hace falta."
+        },
+        {
+          "title": "Tu sonrisa nueva",
+          "description": "Prueba final, tu visto bueno y colocación de las carillas. Terminamos con una revisión y una férula de noche para protegerlas."
+        }
+      ],
+      "travel": "¿Vienes de fuera de Madrid? Te hacemos el tratamiento en semana y media: valoración el miércoles, prueba de tu diseño el lunes y tu sonrisa nueva el jueves.",
+      "resultsTitle": "Sonrisas reales de nuestros pacientes",
+      "faqTitle": "Preguntas frecuentes sobre carillas",
+      "faqs": [
+        {
+          "q": "¿Cuánto duran las carillas de porcelana?",
+          "a": "Con una buena higiene y revisiones periódicas, la porcelana puede durar más de quince años. Además, tu tratamiento tiene 2 años de garantía."
+        },
+        {
+          "q": "¿Hay que limar los dientes?",
+          "a": "Solo cuando hace falta y lo mínimo imprescindible. En la valoración te explicamos qué necesita tu caso concreto."
+        },
+        {
+          "q": "¿Cuántas citas son?",
+          "a": "Tres: valoración, prueba de tu diseño y colocación. Si vienes de fuera de Madrid, lo organizamos en semana y media."
+        },
+        {
+          "q": "¿Se notan las carillas?",
+          "a": "No. Diseñamos la forma y el color según tu cara y tu sonrisa, y la porcelana e.max tiene la misma translucidez que el esmalte natural."
+        },
+        {
+          "q": "¿Qué diferencia hay entre carillas de porcelana y de composite?",
+          "a": "La porcelana es más resistente, no se mancha y mantiene el brillo con los años. El composite es una resina que se trabaja directamente en boca: es más económico, pero se desgasta y se tiñe antes."
+        },
+        {
+          "q": "¿Cuánto cuestan las carillas en Madrid?",
+          "a": "Depende del número de carillas y de cada caso. En la valoración estudiamos tu sonrisa y te damos un presupuesto cerrado y por escrito."
+        }
+      ],
+      "ctaTitle": "¿Hablamos de tu nueva sonrisa?",
+      "ctaText": "Pide tu cita en Calle de Recoletos 20 o escríbenos por WhatsApp y te contamos cómo sería tu caso.",
+      "waMessage": "Hola, me gustaría información sobre las carillas de porcelana."
+    },
+    "smileDesign": {
+      "kicker": "Diseño de sonrisa · Madrid",
+      "title": "Diseño de sonrisa en Madrid",
+      "subtitle": "Una sonrisa diseñada para tu cara, no de catálogo. La ves y la pruebas antes de empezar, y la creamos en nuestro laboratorio propio en solo 3 citas.",
+      "imageAlt": "Diseño digital de sonrisa en Luxury Smile Architects, Madrid",
+      "intro": [
+        "El diseño de sonrisa es un estudio completo de tu cara, tus labios, tus encías y tus dientes para crear una sonrisa en armonía contigo. No se trata solo de dientes más blancos: es proporción, forma y naturalidad.",
+        "Empezamos con fotos y un escaneo digital, diseñamos tu sonrisa en 3D y te la probamos en boca para que la veas en tu propia cara antes de tomar ninguna decisión. Cada diseño lo revisa y aprueba el Dr. Martín Prato.",
+        "Según tu caso, el diseño se hace realidad con carillas de porcelana, carillas de composite, blanqueamiento, ajuste de encías o una combinación de todo, siempre con el tratamiento más conservador posible."
+      ],
+      "benefitsTitle": "Así diseñamos tu sonrisa",
+      "benefits": [
+        {
+          "title": "Hecha para tu cara",
+          "description": "Estudiamos tus rasgos, tu forma de sonreír y tu personalidad. Cada sonrisa es única y a medida."
+        },
+        {
+          "title": "La ves antes de empezar",
+          "description": "Diseño digital en 3D y prueba en boca: decides cómo quieres sonreír antes de hacer nada definitivo."
+        },
+        {
+          "title": "Laboratorio propio",
+          "description": "Tu diseño se fabrica en nuestro laboratorio, sin intermediarios, con control de cada detalle."
+        },
+        {
+          "title": "Materiales de referencia",
+          "description": "Porcelana IPS e.max de Ivoclar, en disilicato de litio y circonio, por su resistencia y naturalidad."
+        },
+        {
+          "title": "Garantía de 2 años",
+          "description": "Confiamos en nuestro trabajo y lo respaldamos con 2 años de garantía."
+        },
+        {
+          "title": "Clínica boutique",
+          "description": "Pocos pacientes y tiempo para cada caso, en Calle de Recoletos 20, Barrio de Salamanca."
+        }
+      ],
+      "stepsTitle": "Tu diseño de sonrisa en 3 citas",
+      "steps": [
+        {
+          "title": "Estudio y valoración",
+          "description": "Fotos, escaneo digital y radiografía con el Dr. César, director clínico. Escuchamos qué te gustaría cambiar y te damos tu plan y presupuesto."
+        },
+        {
+          "title": "Prueba en boca",
+          "description": "Te probamos el diseño aprobado por el Dr. Martín Prato para que veas tu nueva sonrisa en tu cara. Ajustamos forma y color contigo."
+        },
+        {
+          "title": "Tu sonrisa nueva",
+          "description": "Prueba final, tu visto bueno y colocación. Terminamos con una revisión y te explicamos cómo cuidarla."
+        }
+      ],
+      "travel": "¿Vienes de fuera de Madrid? Te hacemos el tratamiento en semana y media: valoración el miércoles, prueba de tu diseño el lunes y tu sonrisa nueva el jueves.",
+      "resultsTitle": "Diseños de sonrisa de nuestros pacientes",
+      "faqTitle": "Preguntas frecuentes sobre el diseño de sonrisa",
+      "faqs": [
+        {
+          "q": "¿Qué es el diseño de sonrisa?",
+          "a": "Es planificar tu nueva sonrisa a partir de tu cara: proporciones, forma de los dientes, color y encías. Se diseña en digital y se prueba en boca antes de empezar."
+        },
+        {
+          "q": "¿Puedo ver el resultado antes?",
+          "a": "Sí. Te probamos el diseño en boca para que lo veas en tu propia cara y decidas con calma."
+        },
+        {
+          "q": "¿Es lo mismo que ponerse carillas?",
+          "a": "No exactamente. Las carillas son una de las formas de llevar el diseño a la boca, pero según tu caso puede bastar con blanqueamiento, composite o un ajuste de encías."
+        },
+        {
+          "q": "¿Cuánto tarda?",
+          "a": "Tres citas. Si vienes de fuera de Madrid, lo organizamos en semana y media."
+        },
+        {
+          "q": "¿Cuánto cuesta un diseño de sonrisa en Madrid?",
+          "a": "Depende de lo que necesite tu sonrisa. En la valoración te damos un plan y un presupuesto cerrado y por escrito."
+        }
+      ],
+      "ctaTitle": "Diseñemos tu sonrisa",
+      "ctaText": "Pide tu cita en Calle de Recoletos 20 o escríbenos por WhatsApp y te contamos cómo sería tu caso.",
+      "waMessage": "Hola, me gustaría información sobre el diseño de sonrisa."
+    }
   }
 }
