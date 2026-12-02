@@ -186,3 +186,13 @@ export function trackLead(): void {
   window.fbq?.("track", "Lead");
   window.gtag?.("event", "generate_lead");
 }
+
+/**
+ * A tap on a WhatsApp shortcut. Same rules as trackLead: event name only, and
+ * only with consent.
+ */
+export function trackContact(): void {
+  if (!isBrowser() || readConsent() !== "granted") return;
+  window.fbq?.("track", "Contact");
+  window.gtag?.("event", "contact");
+}
