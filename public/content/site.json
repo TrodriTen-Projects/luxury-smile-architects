@@ -206,6 +206,23 @@
       }
     },
     {
+      "id": "alvaro",
+      "name": "Dr. Álvaro José Escudero Muñoz",
+      "photo": "/media/team/Alvaro.jpeg",
+      "role": {
+        "es": "Odontólogo",
+        "en": "Dentist"
+      },
+      "credentials": {
+        "es": "Odontólogo con Máster en Endodoncia y Trauma Dentoalveolar",
+        "en": "Dentist with a Master's degree in Endodontics and Dentoalveolar Trauma"
+      },
+      "bio": {
+        "es": "Cuenta con mas de 15 años de experiencia en el manejo de dolor agudo y patologías dentales, odontologia estetica y rehabilitación oral y funcional.",
+        "en": "With over 15 years of experience in the management of acute pain and dental pathologies, aesthetic dentistry and functional oral rehabilitation."
+      }
+    },
+    {
       "id": "elizaveta",
       "name": "Dra. Elizaveta Zusman",
       "photo": "/media/team/Elizaveta-Zusman.jpeg",
@@ -323,7 +340,8 @@
     "/media/patients/Patient_25.jpg",
     "/media/patients/Patient_26.jpg",
     "/media/patients/Patient_27.jpg",
-    "/media/patients/Patient_28.jpg"
+    "/media/patients/Patient_28.jpg",
+    "/media/patients/03a6e542-c7a2-4f88-be7a-53e38bf83814.JPG"
   ],
   "videos": [
     "/media/video/reel-00.mp4",
@@ -338,7 +356,8 @@
     "/media/video/reel-11.mp4",
     "/media/video/reel-12.mp4",
     "/media/video/reel-13.mp4",
-    "/media/video/reel-14.mp4"
+    "/media/video/reel-14.mp4",
+    "/media/video/4d8ab91b-c40d-437d-aa62-c41bce850482 2.MP4"
   ],
   "business": {
     "placeQuery": "Calle de Recoletos 20, 28001 Madrid",
