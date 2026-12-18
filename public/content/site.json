@@ -206,23 +206,6 @@
       }
     },
     {
-      "id": "alvaro",
-      "name": "Dr. Álvaro José Escudero Muñoz",
-      "photo": "/media/team/Alvaro.jpeg",
-      "role": {
-        "es": "Odontólogo",
-        "en": "Dentist"
-      },
-      "credentials": {
-        "es": "Odontólogo con Máster en Endodoncia y Trauma Dentoalveolar",
-        "en": "Dentist with a Master's degree in Endodontics and Dentoalveolar Trauma"
-      },
-      "bio": {
-        "es": "Cuenta con mas de 15 años de experiencia en el manejo de dolor agudo y patologías dentales, odontologia estetica y rehabilitación oral y funcional.",
-        "en": "With over 15 years of experience in the management of acute pain and dental pathologies, aesthetic dentistry and functional oral rehabilitation."
-      }
-    },
-    {
       "id": "elizaveta",
       "name": "Dra. Elizaveta Zusman",
       "photo": "/media/team/Elizaveta-Zusman.jpeg",
